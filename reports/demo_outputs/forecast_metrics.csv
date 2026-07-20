@@ -1,0 +1,3 @@
+model,mae_mw,mape_pct,test_rows
+naive_lag_1,1782.7,5.939273541182939,20
+random_forest,139.4193521825433,0.46261235635297804,20
